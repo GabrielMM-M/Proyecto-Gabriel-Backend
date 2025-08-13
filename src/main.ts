@@ -25,7 +25,7 @@ async function bootstrap() {
   const document = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('apidoc', app, document);
 
-  await app.listen(process.env.APP_PORT);
+  await app.listen(process.env.PORT || 3000);
   console.log(`App corriendo en ${await app.getUrl()}/apidoc`);
 }
 bootstrap();
